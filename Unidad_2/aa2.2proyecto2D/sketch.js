@@ -8,6 +8,7 @@ function setup() {
   angleMode(DEGREES);
   rectMode(CENTER);
 
+  //estrellas random
   for (let i = 0; i < 20; i++) {
     star.push({
       x: random(0, width),
@@ -54,6 +55,7 @@ function draw() {
   ellipse(width * 0.16 + 3, 64, 5, 5);
   pop();
 
+  //funcion de cambio de dia/noche
   push();
   if (mouseIsPressed) {
     noStroke();
@@ -66,7 +68,7 @@ function draw() {
 
   angulo += 0.5;
 
-  // esqueletos 
+  // esqueletos random
   for (let i = 0; i < ske.length; i++) {
     class esqueleto {
       constructor(esq) {
